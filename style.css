@@ -1,0 +1,287 @@
+*{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    font-family: averta;
+}
+
+@font-face{
+    src: url(../AvertaCY-Regular.ttf);
+    font-family: averta;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 911px;
+    margin: 0 auto;
+}
+
+.nav .logo h2 span{
+    background: #458FF6;
+    padding: 5px 13px;
+    border-radius: 10000px;
+    color: white;
+}
+
+.nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+.nav ul li a{
+    color: gray;
+}
+
+.nav ul li a.active{
+    color: black;
+}
+
+/* nav  */
+
+
+.container{
+    margin: 0 auto;
+    width: 911px;
+}
+
+.sec1{
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.sec1 .txt1{
+    padding-top: 100px;
+}
+
+.container .sec1 .txt1 p{
+    color: gray;
+    width: 70%;
+    line-height: 25px;
+}
+
+.custom-button{
+    background-color: #458FF6;
+    color: aliceblue;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+}
+
+.sec1 .img1 img{
+    width: 500px;
+    height: auto;
+}
+/* sec1  */
+
+.container .sec2 .txt2 h2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.container .sec2 .txt2 p{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: gray;
+    line-height: 25px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.sec2 .content::before{
+    content: url("./images/bachground.png");
+    position: absolute;
+    left: 0;
+    transform: translateY(-30%);
+    height: auto;
+    width: 300px;
+    z-index: -1;
+}
+
+.sec2 .content::after{
+    content: url("./images/element.png");
+    position: absolute;
+    right: 100px;
+    transform: translateY(-350%);
+    z-index: -1;
+}
+
+.sec2 .content .cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+} 
+
+.sec2 .content .cards .card{
+    padding: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.082);
+    border-radius: 10px;
+    background: white   ;
+}
+
+.sec2 .content .cards .card .txt p{
+    color: gray;
+    line-height: 25px;
+}
+
+.sec2 .content .cards .card .icon{
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.sec2 .content .sec2-button{
+    background-color: white;
+    color: #458FF6;
+    padding: 10px 20px;
+    border: 1px solid #458FF6;
+    border-radius: 50px;
+    display: block;
+    margin: 20px auto;
+} 
+
+/* sec3 */
+
+.sec3 .img{
+    width: 911px;
+    margin-top: 100px;
+    display: block;;
+}
+.sec3 .nav{
+    width: 250px;
+    margin-top: 10px;
+    display: block;
+    justify-content: center;
+}
+
+.container .sec4 {
+    margin-top: 100px;
+}
+
+.container .sec4 .txt h2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.sec4 .content .cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+} 
+
+.sec4 .content .cards .card{
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.082);
+    border-radius: 10px;
+    background: white   ;
+    overflow: hidden;
+}
+
+.sec4 .content .cards .card .txt{
+    padding: 0 20px;
+}
+
+.sec4 .content .cards .card .txt p{
+    color: gray;
+    line-height: 25px;
+}
+
+.sec4 .content .cards .card .img{
+    width: 100%;
+}
+
+.sec4 .content .cards .card .img img{
+    width: 100%;
+}
+
+.sec4 .content .sec4-button{
+    background-color: white;
+    color: #458FF6;
+    padding: 10px 20px;
+    border: 1px solid #458FF6;
+    border-radius: 50px;
+    display: block;
+    margin: 20px auto;
+} 
+
+/* footer  */
+footer {
+    position: relative;
+    margin-top: 100px;
+    background: #458FF6;
+    min-height: 400px;
+}
+
+footer::before{
+    content: url(./images/element.png);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+footer::after{
+    content: url(./images/element.png);
+    position: absolute;
+    top: -40px;
+    right: 100px;
+}
+
+footer .content{
+    width: 911px;
+    height: 400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+footer .content ul {
+    display: grid;
+    grid-template-columns: 35% 1fr 1fr 1fr;
+}
+
+footer .content ul li h2 {
+    color: white;
+    margin: -5px 0;
+    padding: 0 0 20px 0;
+}
+
+
+footer .content ul li h3 {
+    color: white;
+    margin: 0;
+}
+
+footer .content ul li h2 span {
+    color: #458FF6;
+    background:  white;
+    padding: 5px 13px;
+    border-radius: 10000px;
+}
+
+footer .content ul li {
+    padding: 0 50px 0 0;
+}
+
+footer .content ul li ul {
+    display: unset;
+}
+
+footer .content ul li p {
+    color: #f2f2f2;
+    font-size: 14px;
+}
+
+footer .content ul li ul {
+    display: unset;
+}
+
+footer .content ul li ul li{
+    padding: 0 0 20px 0;
+}
+
+footer .content ul li ul li a{
+    color: #f2f2f2;
+}
